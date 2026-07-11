@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>services — Harry Fitness</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="brand">
+    <img src="logo.png" alt="Harry Fitness Logo" class="logo">
+    <span class="brand-name">Harry Fitness</span>
+</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html" class="active">services</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div style="display:flex;align-items:center;gap:12px;" class="nav-cta">
+      <a href="signin.html" class="btn btn-outline" style="padding:10px 22px;font-size:11px;">Sign In</a>
+      <div class="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="index.html">Home</a><a href="about.html">About</a>
+  <a href="services.html" class="active">services</a><a href="contact.html">Contact</a>
+  <a href="signin.html">Sign In</a>
+</div>
+
+<header class="page-hero with-img" style="background-image:url('bagroundimg.jpg')">
+  <div class="overlay"></div>
+  <div class="wrap inner">
+    <span class="label">What We Offer</span>
+    <h1>Every Class.<br>Every Goal.</h1>
+    <p class="breadcrumb"><a href="index.html">Home</a> / <span>services</span></p>
+  </div>
+</header>
+
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="label section-label">All Programs</span>
+        <h2 class="section-title">6 Classes. Zero Compromises.</h2>
+        <p class="section-sub">Each session designed by certified coaches. All equipment provided.</p>
+      </div>
+    </div>
+    <div class="card-grid">
+
+      <div class="card">
+        <div class="card-img">
+          <img src="blast class.jpg" alt="HIIT Blast">
+          <span class="card-badge">Advanced</span>
+        </div>
+        <div class="card-body">
+          <h3>HIIT Blast</h3>
+          <p>High-intensity intervals that torch calories and build endurance fast. Expect to sweat hard every session.</p>
+          <div class="card-meta"><span>45 min · Mon / Wed / Fri · 6 AM</span><a href="register.html">Book →</a></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">
+          <img src="yoga class.jpg" alt="Power Yoga">
+          <span class="card-badge">All Levels</span>
+        </div>
+        <div class="card-body">
+          <h3>Power Yoga</h3>
+          <p>Strength, flexibility and mental clarity. Guided by certified Iyengar instructors every morning.</p>
+          <div class="card-meta"><span>60 min · Daily · 7 AM</span><a href="register.html">Book →</a></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">
+          <img src="zumbaa.jpg" alt="Zumba">
+          <span class="card-badge">Beginner Friendly</span>
+        </div>
+        <div class="card-body">
+          <h3>Zumba Party</h3>
+          <p>Latin-inspired dance fitness that doesn't feel like a workout — until the next morning.</p>
+          <div class="card-meta"><span>50 min · Tue / Thu / Sat · 10 AM</span><a href="register.html">Book →</a></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">
+          <img src="boxing.jpg" alt="Kickboxing">
+          <span class="card-badge">Intermediate</span>
+        </div>
+        <div class="card-body">
+          <h3>Kickboxing</h3>
+          <p>Full-body cardio meets combat training. Burn 700+ calories and learn real technique.</p>
+          <div class="card-meta"><span>60 min · Mon / Thu / Sat · 7 PM</span><a href="register.html">Book →</a></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">
+          <img src="cycle.jpg" alt="Spin Cycle">
+          <span class="card-badge">All Levels</span>
+        </div>
+        <div class="card-body">
+          <h3>Spin Cycle</h3>
+          <p>Low-impact, high-reward indoor cycling to upbeat tracks. Perfect for joints, great for cardio.</p>
+          <div class="card-meta"><span>45 min · Daily · 6 AM & 7 PM</span><a href="register.html">Book →</a></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">
+          <img src="crossfit.jpg" alt="CrossFit">
+          <span class="card-badge">Advanced</span>
+        </div>
+        <div class="card-body">
+          <h3>CrossFit</h3>
+          <p>Functional movements at high intensity. Builds real-world strength, speed, and mental toughness.</p>
+          <div class="card-meta"><span>60 min · Wed / Fri / Sun · 5:30 PM</span><a href="register.html">Book →</a></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--surf);border-top:1px solid var(--border);">
+  <div class="wrap">
+    <span class="label section-label">Timetable</span>
+    <h2 class="section-title" style="margin-bottom:36px;">This Week's Schedule</h2>
+    <table class="sched">
+      <thead>
+        <tr>
+          <th style="padding-right:24px;">Class</th>
+          <th style="padding-right:24px;">Trainer</th>
+          <th style="padding-right:24px;">Days</th>
+          <th style="padding-right:24px;">Time</th>
+          <th style="padding-right:24px;">Level</th>
+          <th>Slots Left</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>HIIT Blast</td>
+          <td>Likhita</td>
+          <td>Mon · Wed · Fri</td>
+          <td>6:00 AM</td>
+          <td><span class="badge b-gold">Advanced</span></td>
+          <td>12</td>
+        </tr>
+        <tr>
+          <td>Power Yoga</td>
+          <td>Anne</td>
+          <td>Daily</td>
+          <td>7:00 AM</td>
+          <td><span class="badge b-blue">All Levels</span></td>
+          <td>8</td>
+        </tr>
+        <tr>
+          <td>Zumba Party</td>
+          <td>Priya</td>
+          <td>Tue · Thu · Sat</td>
+          <td>10:00 AM</td>
+          <td><span class="badge b-green">Beginner</span></td>
+          <td>5</td>
+        </tr>
+        <tr>
+          <td>Spin Cycle</td>
+          <td>Harry</td>
+          <td>Daily</td>
+          <td>6 AM & 7 PM</td>
+          <td><span class="badge b-blue">All Levels</span></td>
+          <td>3</td>
+        </tr>
+        <tr>
+          <td>Kickboxing</td>
+          <td>Likhita</td>
+          <td>Mon · Thu · Sat</td>
+          <td>7:00 PM</td>
+          <td><span class="badge b-gold">Intermediate</span></td>
+          <td>9</td>
+        </tr>
+        <tr>
+          <td>CrossFit WOD</td>
+          <td>priya</td>
+          <td>Wed · Fri · Sun</td>
+          <td>5:30 PM</td>
+          <td><span class="badge b-red">Advanced</span></td>
+          <td>6</td>
+        </tr>
+      </tbody>
+    </table>
+    <div style="margin-top:36px;text-align:center;">
+      <a href="register.html" class="btn btn-gold">Register & Book a Class</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+<a href="index.html" class="brand">
+    <img src="logo.png" alt="Harry Fitness Logo" class="footer-logo">
+    <span class="brand-name">Harry Fitness</span>
+</a>
+        <p class="footer-tagline">Hyderabad's most intense fitness community.</p>
+        <div class="socials">
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-youtube"></i></a>
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-x-twitter"></i></a>
+</div>
+      </div>
+      <div><h5>Quick Links</h5><ul>
+        <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+        <li><a href="services.html">services</a></li><li><a href="contact.html">Contact</a></li>
+      </ul></div>
+      <div><h5>Account</h5><ul>
+        <li><a href="signin.html">Sign In</a></li><li><a href="register.html">Register</a></li>
+      </ul></div>
+      <div><h5>Contact</h5><ul>
+        <li>Plot 14, Road 12, Banjara Hills</li>
+        <li>Hyderabad — 500 034</li>
+        <li>+91 9999999999</li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Harry Fitness Pvt. Ltd.</span><span>Privacy · Terms</span></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

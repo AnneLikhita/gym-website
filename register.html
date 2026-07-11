@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register — Harry Fitness</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="auth-wrap">
+
+ 
+  <div class="auth-side" style="background-image:url('contactimg.jpg')">
+    <div class="overlay"></div>
+    <div class="inner">
+      <a href="index.html" class="brand">
+    <img src="logo.png" alt="Harry Fitness Logo" class="logo">
+    <span class="brand-name">Harry Fitness</span>
+</a>
+      <h2>Your transformation starts here.</h2>
+      <p>Create your account, choose a plan, and book your first class — all in under 3 minutes.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:24px;">
+        <div style="border:1px solid var(--border);padding:6px 14px;border-radius:100px;font-family:'Montserrat',sans-serif;font-size:11px;color:var(--muted);">📍 3 Branches in HYD</div>
+        <div style="border:1px solid var(--border);padding:6px 14px;border-radius:100px;font-family:'Montserrat',sans-serif;font-size:11px;color:var(--muted);">💪 18 Expert Trainers</div>
+        <div style="border:1px solid var(--border);padding:6px 14px;border-radius:100px;font-family:'Montserrat',sans-serif;font-size:11px;color:var(--muted);">🔓 Cancel Anytime</div>
+      </div>
+    </div>
+  </div>
+
+ 
+  <div class="auth-form-side" style="align-items:flex-start;padding-top:56px;padding-bottom:56px;">
+    <div class="auth-box" style="max-width:460px;">
+      <span class="label" style="margin-bottom:12px;display:block;">New Member</span>
+      <h1>Register</h1>
+      <p class="sub">Fill in your details — takes under 2 minutes.</p>
+
+      <div class="success-banner">🎉 Account created! Redirecting you to sign in…</div>
+
+      <form data-v data-msg="🎉 Account created! Redirecting you to sign in…" data-redirect="signin.html">
+
+        <div class="field">
+          <label>Full Name</label>
+          <input type="text" name="name" required placeholder="Enter ur Name">
+          <div class="field-error"></div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label>Email Address</label>
+            <input type="email" name="email" required placeholder="mail@example.com">
+            <div class="field-error"></div>
+          </div>
+          <div class="field">
+            <label>Phone Number</label>
+            <input type="tel" name="phone" required placeholder="Enter Number with +91">
+            <div class="field-error"></div>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label>Date of Birth</label>
+            <input type="date" name="dob" required>
+            <div class="field-error"></div>
+          </div>
+          <div class="field">
+            <label>Preferred Branch</label>
+            <select name="branch">
+              <option>Banjara Hills</option>
+              <option>Madhapur</option>
+              <option>Gachibowli</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label>City</label>
+            <input type="text" name="city" required placeholder="Enter City">
+            <div class="field-error"></div>
+          </div>
+          <div class="field">
+            <label>PIN Code</label>
+            <input type="text" name="pin" required placeholder="Enter Pin">
+            <div class="field-error"></div>
+          </div>
+        </div>
+        <div class="field">
+    <label>Address</label>
+    <input type="text" name="address" required placeholder="Enter House No, Street">
+    <div class="field-error"></div>
+</div>
+        <div class="field">
+          <label>State</label>
+          <input type="text" name="state" required placeholder="Enter State">
+          <div class="field-error"></div>
+        </div>
+
+        <div class="field">
+          <label>Membership Plan</label>
+          <select name="plan">
+            <option>Starter — ₹999 / month</option>
+            <option>Pro — ₹1,999 / month</option>
+            <option>Elite — ₹3,499 / month</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>
+            Profile Photo <span style="text-transform:none;letter-spacing:normal;
+          font-family:'Inter',sans-serif;color:var(--muted);
+          font-size:11px;">(Optional)</span>
+          </label>
+          <input type="file" name="photo" accept="image/*" style="color:var(--muted);">
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label>Password</label>
+            <input type="password" name="pw" required data-min="8" placeholder="••••••••">
+            <div class="field-error"></div>
+          </div>
+          <div class="field">
+            <label>Confirm Password</label>
+            <input type="password" name="cpw" required placeholder="••••••••">
+            <div class="field-error"></div>
+          </div>
+        </div>
+
+        <div class="check-row">
+          <input type="checkbox" id="terms" name="terms" required>
+          <label for="terms" style="font-family:'Inter',sans-serif;text-transform:none;letter-spacing:normal;font-size:13px;color:var(--muted);margin:0;">
+            I agree to the <a href="#" style="color:var(--gold);border-bottom:1px solid rgba(201,168,76,0.4);">Terms of Service</a> and <a href="#" style="color:var(--gold);border-bottom:1px solid rgba(201,168,76,0.4);">Privacy Policy</a>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-gold btn-block">Create Account</button>
+      </form>
+
+      <p class="auth-switch">Already a member? <a href="signin.html">Sign In here</a></p>
+    </div>
+  </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

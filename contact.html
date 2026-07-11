@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Harry Fitness</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="wrap nav-inner">
+   <a href="index.html" class="brand">
+    <img src="logo.png" alt="Harry Fitness Logo" class="logo">
+    <span class="brand-name">Harry Fitness</span>
+</a>
+  
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">services</a>
+      <a href="contact.html" class="active">Contact</a>
+    </div>
+<div class="nav-cta">
+    <a href="signin.html" class="btn btn-outline">Sign In</a>
+    <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</div>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="index.html">Home</a><a href="about.html">About</a>
+  <a href="services.html">services</a><a href="contact.html" class="active">Contact</a>
+  <a href="signin.html">Sign In</a>
+</div>
+
+<header class="page-hero with-img" style="background-image:url('contactimg.jpg')">
+  <div class="overlay"></div>
+  <div class="wrap inner">
+    <span class="label">Get In Touch</span>
+    <h1>Let's Talk.</h1>
+    <p class="breadcrumb"><a href="index.html">Home</a> / <span>Contact</span></p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <span class="label section-label">Find Us</span>
+        <h2 class="section-title" style="margin-bottom:32px;">3 Branches in Hyderabad</h2>
+        <div class="c-item">
+          <div class="c-icon">📍</div>
+          <div class="c-body"><h4>Banjara Hills (HQ)</h4><p>Plot 14, Road 12, Banjara Hills, Hyderabad — 500 034</p></div>
+        </div>
+        <div class="c-item">
+          <div class="c-icon">📍</div>
+          <div class="c-body"><h4>Madhapur</h4><p>Cyber Towers Lane, Madhapur, Hyderabad — 500 081</p></div>
+        </div>
+        <div class="c-item">
+          <div class="c-icon">📍</div>
+          <div class="c-body"><h4>Gachibowli</h4><p>DLF Cybercity Road, Gachibowli, Hyderabad — 500 032</p></div>
+        </div>
+        <div class="c-item">
+          <div class="c-icon">📞</div>
+          <div class="c-body"><h4>Phone</h4><p>+91 98765 43210</p></div>
+        </div>
+        <div class="c-item">
+          <div class="c-icon">✉️</div>
+          <div class="c-body"><h4>Email</h4><p>info@harryfitness.com</p></div>
+        </div>
+        <div class="c-item">
+          <div class="c-icon">🕐</div>
+          <div class="c-body"><h4>Timings</h4><p>Mon – Sat: 5:30 AM – 10:00 PM<br>Sunday: 6:00 AM – 8:00 PM</p></div>
+        </div>
+      </div>
+
+      <div class="form-box">
+        <span class="label section-label" style="display:block;margin-bottom:10px;">Send a Message</span>
+        <h2 style="font-size:28px;margin-bottom:6px;">We reply within 2 hours</h2>
+        <p style="color:var(--muted);font-size:14px;margin-bottom:28px;">Questions about membership, services, or personal training.</p>
+        <div class="success-banner">Message received! We'll get back to you within 2 hours. ✦</div>
+        <form data-v data-msg="Message received! We'll get back to you within 2 hours. ✦">
+          <div class="field-row">
+            <div class="field">
+              <label>Full Name</label>
+              <input type="text" name="name" required placeholder="Enter Name">
+              <div class="field-error"></div>
+            </div>
+            <div class="field">
+              <label>Phone</label>
+              <input type="tel" name="phone" required placeholder="Enter Number with +91">
+              <div class="field-error"></div>
+            </div>
+          </div>
+          <div class="field">
+            <label>Email</label>
+            <input type="email" name="email" required placeholder="mail@example.com">
+            <div class="field-error"></div>
+          </div>
+          <div class="field">
+            <label>I'm Interested In</label>
+            <select name="interest">
+              <option>Membership Plans</option>
+              <option>Personal Training</option>
+              <option>Group services</option>
+              <option>Corporate Packages</option>
+              <option>General Enquiry</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Message</label>
+            <textarea name="message" required placeholder="Tell us your fitness goal or question…"></textarea>
+            <div class="field-error"></div>
+          </div>
+          <button type="submit" class="btn btn-gold btn-block">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="brand">
+    <img src="logo.png" alt="Harry Fitness Logo" class="footer-logo">
+    <span class="brand-name">Harry Fitness</span>
+</a>
+        <p class="footer-tagline">Hyderabad's most intense fitness community.</p>
+        <div class="socials">
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-youtube"></i></a>
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-x-twitter"></i></a>
+</div>
+      </div>
+      <div><h5>Quick Links</h5><ul>
+        <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+        <li><a href="services.html">services</a></li><li><a href="contact.html">Contact</a></li>
+      </ul></div>
+      <div><h5>Account</h5><ul>
+        <li><a href="signin.html">Sign In</a></li><li><a href="register.html">Register</a></li>
+      </ul></div>
+      <div><h5>Contact</h5><ul>
+        <li>Plot 14, Road 12, Banjara Hills</li>
+        <li>Hyderabad — 500 034</li>
+        <li>+91 9999999999</li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Harry Fitness Pvt. Ltd.</span><span>Privacy · Terms</span></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
